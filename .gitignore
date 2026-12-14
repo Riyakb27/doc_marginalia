@@ -1,0 +1,15 @@
+@"
+.venv/
+venv/
+.env
+.env.*
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+data/
+uploads/
+*.pdf
+*.docx
+.vscode/
+Thumbs.db
+"@ | Set-Content .gitignore
